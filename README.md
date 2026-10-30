@@ -1,7 +1,7 @@
 # Smart India Hackathon Workshop
-# Date:
-## Reference Number:
-## Name:
+# Date:30/10/2026
+## Reference Number:26018370
+## Name:S.sakthi sree
 
 ## Problem Title
 SIH 26033: Multiple intermediaries reduce farmers earnings and increase consumer prices.
@@ -13,40 +13,71 @@ Ministry of Consumer Affairs, Food & Public Distribution
 Agriculture, FoodTech & Rural Development
 
 ## Problem Description
-Expected Solution: Create a digital marketplace that:
+The main problem in agriculture is that farmers depend on multiple middlemen to sell their products. Because of this, farmers receive less profit while consumers pay higher prices.
 
-• Connects farmers/FPOs directly with consumers and bulk buyers.
-• Provides logistics support.
-• Uses AI for demand forecasting and route optimization.
+Our idea, FarmConnect, is a smart digital platform that connects farmers and FPOs directly with consumers, retailers and bulk buyers.
+
+It uses AI technology to predict product demand, suggest better selling opportunities and find efficient delivery routes. It also provides logistics support to make transportation easier.
+
 
 Benefits:
+1. Benefits to Farmers
+- Earn more profit by avoiding middlemen.
+- Get fair prices for their products.
+- Reach more customers directly.
+- Reduce the difficulty of finding buyers.
+2. Benefits to Consumers
+- Buy fresh products at lower prices.
+- Get direct access to farmers.
+- Know product prices and availability.
+- Enjoy convenient home delivery.
+3. Economic Benefits
+- Reduces unnecessary commission charges.
+- Improves farmers' financial growth.
+- Creates new business opportunities.
+4. Environmental Benefits
+- Reduces food wastage.
+- Saves transportation time and fuel.
+- Improves delivery route efficiency.
+  
+Overall Benefit:
 
-• Better prices for farmers.
-• Lower prices for consumers.
-• Reduced supply chain inefficiencies.
+FarmConnect creates a win-win situation where farmers earn more, consumers spend less, and agricultural products reach people faster.
+
 
 ## Proposed Solution
-Remove These Lines
-1. Detailed explanation of the proposed solution
-2. How it addresses the problem
-3. Innovation and uniqueness of the solution
+Direct connection between farmers and buyers.
+AI-based smart price suggestions.
+Live product availability and online ordering.
+Smart delivery and logistics management.
+Regional language support for farmers.
+
 
 ## Technical Approach
-Remove These Lines
-1. Technologies to be used (e.g. programming languages, frameworks, hardware)
-2. Methodology and process for implementation <b>(Flow Charts/Images/ working prototype)</b>
+Frontend: HTML, CSS, JavaScript.
+Backend: Python.
+Database: MySQL.
+AI/ML: Demand prediction.
+Google Maps API: Delivery route optimization.
+
 
 ## Feasibility and Viability
-Remove These Lines
-1. Analysis of the feasibility of the idea
-2. Potential challenges and risks
-3. Strategies for overcoming these challenges
+Easy to develop using existing technologies.
+Simple interface for farmers.
+Regional language support.
+Partnerships with local delivery services.
+Can be expanded to different villages and cities.
+
 
 ## Impact and Benefits
-Remove These Lines
-1. Potential impact on the target audience
-2. Benefits of the solution (social, economic, environmental, etc.)
+Farmers receive better prices.
+Consumers get affordable fresh products.
+Reduces unnecessary intermediaries.
+Minimizes food wastage.
+Improves rural agricultural development.
 
 ## Research and References
-Remove These Lines
-1. Details / Links of the reference and research work
+Smart India Hackathon – https://sih.gov.in/
+e-NAM – https://enam.gov.in/
+Ministry of Agriculture – https://agriwelfare.gov.in/
+Research on AI in agriculture and smart logistics.
