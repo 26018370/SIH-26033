@@ -43,6 +43,10 @@ Benefits:
 Overall Benefit:
 
 FarmConnect creates a win-win situation where farmers earn more, consumers spend less, and agricultural products reach people faster.
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-01 at 18 50 31" src="https://github.com/user-attachments/assets/ff9fdb24-c25e-4465-9618-e51092f92a45" />
+<img width="1297" height="730" alt="Screenshot 2026-12-01 185320" src="https://github.com/user-attachments/assets/9ca62c27-474c-4567-8574-f80813c947a5" />
+
+
 
 
 ## Proposed Solution
